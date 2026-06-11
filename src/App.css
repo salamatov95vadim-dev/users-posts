@@ -1,0 +1,25 @@
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.card {
+  border: 1px solid #cccccc;
+  margin-bottom: 15px;
+  border-radius: 8px;
+}
+
+.card-header {
+  background: #f0f0f0;
+  padding: 10px;
+  font-weight: bold;
+}
+
+.card-body {
+  padding: 10px;
+}
+
+.card-body h2 {
+  margin-top: 0;
+}
